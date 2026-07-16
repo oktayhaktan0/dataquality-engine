@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataquality-engine"
+version = "1.0.0"
+description = "A lightweight, configuration-driven data quality engine for CSV pipelines."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Oktay Haktan" }]
+dependencies = []
+
+[project.scripts]
+dataquality = "dataquality.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dataquality*"]
